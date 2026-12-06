@@ -1,0 +1,11 @@
+{
+  "name": "brightwheel-monthly-archive",
+  "version": "1.3.2",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

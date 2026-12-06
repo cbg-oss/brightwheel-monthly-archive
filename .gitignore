@@ -1,0 +1,25 @@
+# Local archives, backups, and test files
+[Pp]hotos/
+[Ss]taging/
+/archive/
+archive-index.json
+finalized-index.json
+captions.csv
+.brightwheel-*
+Brightwheel April repair backup */
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[wW][eE][bB][pP]
+*.[gG][iI][fF]
+*.[aA][vV][iI][fF]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[mM][pP]4
+*.[tT][sS]
+*.[wW][eE][bB][mM]
+*.zip
+/.test-work/
+node_modules/
+.DS_Store
+Thumbs.db

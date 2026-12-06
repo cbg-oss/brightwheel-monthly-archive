@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Brightwheel Monthly Archive",
+  "version": "1.3.2",
+  "description": "Archives photos, videos, and captions by month from the Brightwheel feed you open.",
+  "permissions": ["sidePanel", "scripting"],
+  "host_permissions": ["https://schools.mybrightwheel.com/*", "https://cdn.mybrightwheel.com/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "Brightwheel Monthly Archive"},
+  "side_panel": {"default_path": "panel.html"},
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src https://cdn.mybrightwheel.com"
+  }
+}

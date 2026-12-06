@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brightwheel Monthly Archive</title>
+<link rel="stylesheet" href="panel.css">
+<main>
+  <h1>Brightwheel Monthly Archive</h1>
+  <label for="month">Archive month</label>
+  <input id="month" type="month" required>
+  <label for="kind">Media to scan</label>
+  <select id="kind">
+    <option value="auto">Follow Brightwheel filter</option>
+    <option value="photo">Photos</option>
+    <option value="video">Videos</option>
+  </select>
+  <p id="instructions">Set the date range on the Brightwheel feed and choose <strong>Photo</strong> or <strong>Video</strong>.</p>
+  <button id="scan">Scan filtered feed</button>
+  <button id="save" disabled>Choose staging folder and save</button>
+  <button id="retry" hidden disabled>Retry failed downloads</button>
+  <p id="status" role="status" aria-live="polite"></p>
+  <details id="coverage" hidden>
+    <summary>Media ready by date</summary>
+    <ul id="date-counts"></ul>
+  </details>
+  <details id="review" hidden>
+    <summary>Review dates, times, and captions locally</summary>
+    <ol id="posts"></ol>
+  </details>
+</main>
+<script type="module" src="panel.mjs"></script>
+</html>
